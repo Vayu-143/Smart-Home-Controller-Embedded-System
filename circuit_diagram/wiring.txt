@@ -1,0 +1,42 @@
+================================================================================
+SMART HOME CONTROLLER - PIN & HARDWARE WIRING SPECIFICATION
+================================================================================
+
+1. SENSORS:
+   - PIR Sensor:
+     * VCC  -> Arduino 5V
+     * GND  -> Arduino GND
+     * OUT  -> Arduino D2
+   - DHT22 (Temperature & Humidity):
+     * VCC  -> Arduino 5V
+     * GND  -> Arduino GND
+     * DATA -> Arduino D3
+   - LDR Module (Analog Light Sensor):
+     * VCC  -> Arduino 5V
+     * GND  -> Arduino GND
+     * AO   -> Arduino A0
+
+2. ACTUATORS & INDICATORS:
+   - Room Light (Red LED via 220 Ohm Resistor):
+     * Anode (+) -> Arduino D4
+     * Cathode (-) -> Resistor -> GND
+   - Fan / Ventilation (Blue LED via 220 Ohm Resistor):
+     * Anode (+) -> Arduino D5
+     * Cathode (-) -> Resistor -> GND
+   - Security Buzzer:
+     * Positive (+) -> Arduino D6
+     * Negative (-) -> Arduino GND
+
+3. USER INTERFACE & OVERRIDES:
+   - Security Arm/Disarm Switch:
+     * Center Pin -> Arduino D7
+     * Side Pin   -> Arduino GND (Configured with internal PULLUP)
+   - Manual Appliance Override Switch:
+     * Center Pin -> Arduino D8
+     * Side Pin   -> Arduino GND (Configured with internal PULLUP)
+   - 16x2 I2C Character LCD:
+     * VCC -> Arduino 5V
+     * GND -> Arduino GND
+     * SDA -> Arduino A4
+     * SCL -> Arduino A5
+================================================================================
